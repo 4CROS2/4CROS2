@@ -1,4 +1,4 @@
-# 👋 Hi there! I'm Yeferson Yair Tejada Rivas (4CROS2)
+# 👋 Hi there! I'm Yeferson Yair Tejada Rivas (4CROSS)
 
 ## 🚀 Mobile Application Developer
 
