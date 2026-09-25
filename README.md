@@ -1,37 +1,61 @@
-# 👋 Hi there! I'm Yeferson Yair Tejada Rivas (4CROSS)
+👋 Hi there! I’m Yeferson Yair Tejada Rivas (4CROSS)
 
-## 🚀 Mobile Application Developer
+🚀 Mobile & Backend Software Developer
 
-I'm passionate about building mobile solutions that make a real difference in people's lives. My goal is to turn ideas into functional, intuitive, and high-performance apps that solve real-world problems for users and clients.
+I’m a software developer based in Colombia, focused on building scalable mobile and backend solutions. I specialize in Flutter and Dart for cross-platform applications, while also developing backend services and APIs using Go and Python.
 
----
+I’m passionate about software architecture, clean and maintainable code, and turning ideas into reliable products that solve real-world problems.
 
-### 🛠️ Technologies & Tools
+⸻
 
-- **Main Framework:** Flutter
-- **State Management:** flutter_bloc
-- **Dependency Injection:** get_it
-- **Navigation:** go_router
-- **Languages:** Dart, JavaScript (backend)
-- **Databases:** Firebase, MongoDB
+🛠️ Technologies & Tools
 
----
+* Architecture & Patterns: Clean Architecture, Feature-First Architecture, Repository Pattern
+* Mobile Development: Flutter, Dart
+* Backend Development: Go (Golang), Python, Node.js
+* Web Development: Vue.js, TypeScript
+* State Management: flutter_bloc, Provider
+* Dependency Injection: get_it
+* Navigation: go_router
+* Backend & Databases: Firebase, Appwrite, MongoDB
+* APIs & Services: REST APIs, Firebase Cloud Functions
+* DevOps & Tooling: Docker, Git, GitHub Actions, FVM
+* Operating Systems: Linux (Ubuntu/Fedora), macOS, Windows
+* Testing: Unit Testing, AAA (Arrange-Act-Assert)
 
-### 💡 About Me
+⸻
 
-I thrive on developing mobile applications that address real needs. I enjoy every stage of the process—from designing architecture to launching the app. I'm always eager to learn new technologies and improve my skills to deliver the best possible products.
+💡 About Me
 
----
+I enjoy building software across the entire development lifecycle—from designing application architecture and developing mobile interfaces to creating backend services, APIs, databases, and deployment workflows.
 
-### 🌐 Connect with me
+My main expertise is Flutter and Dart, but I also work with Go and Python to build backend services and supporting tools. I’m particularly interested in designing systems with clear boundaries, scalable architectures, and maintainable code.
 
-[![LinkedIn](https://img.shields.io/badge/-Yeferson%20Yair%20Tejada%20Rivas-blue?logo=linkedin&logoColor=white&style=for-the-badge)](https://www.linkedin.com/in/yeferson-yair-tejada-rivas-8010221a4/)
+I enjoy exploring new technologies, experimenting with different approaches, and continuously improving my engineering skills. I believe good software is not only about making something work, but also about making it understandable, testable, scalable, and easy to evolve.
 
----
+⸻
 
-<!-- If you have featured projects, add them here
-## 🚩 Featured Projects
-- [Project Name](URL): Short description.
--->
+🚩 Featured Projects
 
-Thanks for visiting my profile! 🚀
+* Atendo: A Flutter-based telemedicine application for managing patient consultations and medical workflows, featuring Firebase authentication, real-time video calls, role-based experiences, and automated prescription generation.
+* QuickDrop: A multi-application delivery platform developed for the municipality of Istmina, Chocó, including mobile applications, backend services, and supporting infrastructure.
+* Roadway: A Flutter travel and tourism application focused on itinerary and route planning, featuring interactive Mapbox maps, Appwrite integration, vehicle information, lodging, fuel stations, and EV charging points.
+* Antly: A personal finance and daily expense tracking application focused on making everyday expense management simple and intuitive, with shared expense capabilities and cloud synchronization.
+
+⸻
+
+🧰 Current Focus
+
+* 📱 Advanced Flutter & Dart development
+* 🧩 Clean Architecture and scalable application design
+* ⚙️ Backend development with Go and Python
+* ☁️ Firebase and Appwrite
+* 🐳 Docker and containerized workflows
+* 🧪 Automated testing and maintainable code
+* 🔧 Native platform integration for Android and iOS
+* 🗺️ Maps, navigation, and location-based applications
+
+⸻
+
+🌐 Connect with me
+
