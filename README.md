@@ -176,7 +176,7 @@ Personal finance and daily expense tracker that keeps everyday money management 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=4CROS2&theme=github-dark-blue&hide_border=true&background=161B22&ring=7C4DFF&fire=4FC3F7&currStreakLabel=4FC3F7"/>
-    <img src="https://streak-stats.demolab.com?user=4CROS2&hide_border=true&ring=5E35B1&fire=0277BD&currStreakLabel=0277BD" alt="Streak stats" width="99%"/>
+    <img src="https://streak-stats.demolab.com?user=4CROS2&hide_border=true&ring=5E35B1&fire=0277BD&currStreakLabel=0277BD" alt="Streak stats" width="60%"/>
   </picture>
 </p>
 
