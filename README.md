@@ -180,12 +180,14 @@ Personal finance and daily expense tracker that keeps everyday money management 
   </picture>
 </p>
 
+<!-- SNAKE: uncomment once the Profile cards workflow has generated assets/snake-*.svg
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/4CROS2/4CROS2/main/assets/snake-dark.svg"/>
     <img src="https://raw.githubusercontent.com/4CROS2/4CROS2/main/assets/snake-light.svg" alt="Contribution snake" width="99%"/>
   </picture>
 </p>
+-->
 
 ## 🧰 Current focus
 
