@@ -1,0 +1,45 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "0 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/profile-cards.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # Stats & languages need a token that can read private repos:
+      # add a fine-grained PAT (Repository access: All, Metadata: read) as the
+      # METRICS_TOKEN secret. Without it this step is skipped and the
+      # committed cards are kept as they are.
+      - name: Generate stats cards
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        if: env.GH_TOKEN != ''
+        run: python3 scripts/generate_cards.py
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?color_snake=#5e35b1&color_dots=#ebedf0,#b3e5fc,#4fc3f7,#0288d1,#01579b
+            assets/snake-dark.svg?palette=github-dark&color_snake=#7c4dff&color_dots=#161b22,#0b3954,#0277bd,#29b6f6,#81d4fa
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          git diff --cached --quiet || git commit -m "chore: refresh profile cards"
+          git push

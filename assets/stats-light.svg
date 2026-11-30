@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="235" viewBox="0 0 495 235" role="img" aria-label="GitHub activity">
+<style>
+  text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;fill:#1f2328}
+  .muted{fill:#59636e} .title{font-size:17px;font-weight:700;fill:#0277bd}
+  .fade{opacity:0;animation:fade .6s ease-out forwards}
+  .grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .8s cubic-bezier(.2,.8,.2,1) forwards}
+  .growx{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:growx .9s cubic-bezier(.2,.8,.2,1) forwards}
+  .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s ease-out forwards}
+  @keyframes fade{to{opacity:1}} @keyframes grow{to{transform:scaleY(1)}}
+  @keyframes growx{to{transform:scaleX(1)}} @keyframes draw{to{stroke-dashoffset:0}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0277bd"/><stop offset="1" stop-color="#5e35b1"/></linearGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0277bd" stop-opacity=".45"/><stop offset="1" stop-color="#0277bd" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="494" height="234" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="24" y="36" class="title">GitHub activity</text>
+<g class="fade" style="animation-delay:0ms"><circle cx="30" cy="69" r="4" fill="url(#g)"/><text x="44" y="74" font-size="14" class="muted">Total contributions</text><text x="300" y="74" font-size="15" font-weight="700">4,090</text></g>
+<g class="fade" style="animation-delay:120ms"><circle cx="30" cy="99" r="4" fill="url(#g)"/><text x="44" y="104" font-size="14" class="muted">Contributions (last 12 months)</text><text x="300" y="104" font-size="15" font-weight="700">666</text></g>
+<g class="fade" style="animation-delay:240ms"><circle cx="30" cy="129" r="4" fill="url(#g)"/><text x="44" y="134" font-size="14" class="muted">Repositories (public + private)</text><text x="300" y="134" font-size="15" font-weight="700">78</text></g>
+<g class="fade" style="animation-delay:360ms"><circle cx="30" cy="159" r="4" fill="url(#g)"/><text x="44" y="164" font-size="14" class="muted">Current streak · longest (12m)</text><text x="300" y="164" font-size="15" font-weight="700">0 · 6 days</text></g>
+<g class="fade" style="animation-delay:480ms"><circle cx="30" cy="189" r="4" fill="url(#g)"/><text x="44" y="194" font-size="14" class="muted">Stars earned · followers</text><text x="300" y="194" font-size="15" font-weight="700">24 · 14</text></g>
+<text x="395" y="62" font-size="12" class="muted">per year</text>
+<rect class="grow" style="animation-delay:300ms" x="395" y="204.4" width="14" height="3.6" rx="3" fill="url(#g)"><title>2022: 51</title></rect><text x="402.0" y="222" font-size="9" text-anchor="middle" class="muted">22</text>
+<rect class="grow" style="animation-delay:400ms" x="415" y="197.5" width="14" height="10.5" rx="3" fill="url(#g)"><title>2023: 149</title></rect><text x="422.0" y="222" font-size="9" text-anchor="middle" class="muted">23</text>
+<rect class="grow" style="animation-delay:500ms" x="435" y="98.4" width="14" height="109.6" rx="3" fill="url(#g)"><title>2024: 1550</title></rect><text x="442.0" y="222" font-size="9" text-anchor="middle" class="muted">24</text>
+<rect class="grow" style="animation-delay:600ms" x="455" y="88.0" width="14" height="120.0" rx="3" fill="url(#g)"><title>2025: 1697</title></rect><text x="462.0" y="222" font-size="9" text-anchor="middle" class="muted">25</text>
+<rect class="grow" style="animation-delay:700ms" x="475" y="162.5" width="14" height="45.5" rx="3" fill="url(#g)"><title>2026: 643</title></rect><text x="482.0" y="222" font-size="9" text-anchor="middle" class="muted">26</text>
+</svg>

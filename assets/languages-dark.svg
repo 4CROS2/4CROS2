@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="235" viewBox="0 0 495 235" role="img" aria-label="Languages across all my repos">
+<style>
+  text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Sans-Serif;fill:#e6edf3}
+  .muted{fill:#8b949e} .title{font-size:17px;font-weight:700;fill:#4fc3f7}
+  .fade{opacity:0;animation:fade .6s ease-out forwards}
+  .grow{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .8s cubic-bezier(.2,.8,.2,1) forwards}
+  .growx{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:growx .9s cubic-bezier(.2,.8,.2,1) forwards}
+  .draw{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s ease-out forwards}
+  @keyframes fade{to{opacity:1}} @keyframes grow{to{transform:scaleY(1)}}
+  @keyframes growx{to{transform:scaleX(1)}} @keyframes draw{to{stroke-dashoffset:0}}
+</style>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4fc3f7"/><stop offset="1" stop-color="#7c4dff"/></linearGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4fc3f7" stop-opacity=".45"/><stop offset="1" stop-color="#4fc3f7" stop-opacity="0"/></linearGradient></defs>
+<rect x=".5" y=".5" width="494" height="234" rx="10" fill="#161b22" stroke="#30363d"/>
+<text x="24" y="36" class="title">Languages across all my repos</text>
+<rect x="24" y="56" width="447" height="10" rx="5" fill="#21262d"/>
+<clipPath id="bar"><rect x="24" y="56" width="447" height="10" rx="5"/></clipPath><g clip-path="url(#bar)" class="growx">
+<rect x="24.00" y="56" width="238.04" height="10" fill="#00B4AB"/>
+<rect x="262.04" y="56" width="35.20" height="10" fill="#e34c26"/>
+<rect x="297.24" y="56" width="30.75" height="10" fill="#F05138"/>
+<rect x="327.99" y="56" width="30.22" height="10" fill="#00ADD8"/>
+<rect x="358.22" y="56" width="30.04" height="10" fill="#3178c6"/>
+<rect x="388.25" y="56" width="27.42" height="10" fill="#f1e05a"/>
+<rect x="415.67" y="56" width="17.23" height="10" fill="#c6538c"/>
+<rect x="432.90" y="56" width="15.93" height="10" fill="#663399"/>
+</g>
+<g class="fade" style="animation-delay:200ms"><circle cx="30" cy="91" r="6" fill="#00B4AB"/><text x="44" y="96" font-size="14">Dart</text><text x="224" y="96" font-size="13" text-anchor="end" class="muted">53.3%</text></g>
+<g class="fade" style="animation-delay:290ms"><circle cx="260" cy="91" r="6" fill="#e34c26"/><text x="274" y="96" font-size="14">HTML</text><text x="454" y="96" font-size="13" text-anchor="end" class="muted">7.9%</text></g>
+<g class="fade" style="animation-delay:380ms"><circle cx="30" cy="119" r="6" fill="#F05138"/><text x="44" y="124" font-size="14">Swift</text><text x="224" y="124" font-size="13" text-anchor="end" class="muted">6.9%</text></g>
+<g class="fade" style="animation-delay:470ms"><circle cx="260" cy="119" r="6" fill="#00ADD8"/><text x="274" y="124" font-size="14">Go</text><text x="454" y="124" font-size="13" text-anchor="end" class="muted">6.8%</text></g>
+<g class="fade" style="animation-delay:560ms"><circle cx="30" cy="147" r="6" fill="#3178c6"/><text x="44" y="152" font-size="14">TypeScript</text><text x="224" y="152" font-size="13" text-anchor="end" class="muted">6.7%</text></g>
+<g class="fade" style="animation-delay:650ms"><circle cx="260" cy="147" r="6" fill="#f1e05a"/><text x="274" y="152" font-size="14">JavaScript</text><text x="454" y="152" font-size="13" text-anchor="end" class="muted">6.1%</text></g>
+<g class="fade" style="animation-delay:740ms"><circle cx="30" cy="175" r="6" fill="#c6538c"/><text x="44" y="180" font-size="14">SCSS</text><text x="224" y="180" font-size="13" text-anchor="end" class="muted">3.9%</text></g>
+<g class="fade" style="animation-delay:830ms"><circle cx="260" cy="175" r="6" fill="#663399"/><text x="274" y="180" font-size="14">CSS</text><text x="454" y="180" font-size="13" text-anchor="end" class="muted">3.6%</text></g>
+<g class="fade" style="animation-delay:920ms"><circle cx="30" cy="203" r="6" fill="#8b949e"/><text x="44" y="208" font-size="14">Other</text><text x="224" y="208" font-size="13" text-anchor="end" class="muted">5.0%</text></g>
+</svg>
