@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:4fc3f7,55:0277bd,100:7c4dff&text=Yeferson%20Tejada%20%C2%B7%204CROSS&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Mobile%20%26%20Backend%20Software%20Developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Yeferson Tejada · 4CROSS" width="100%"/>
+  <img src="assets/header.svg" alt="Yeferson Tejada · 4CROSS" width="100%"/>
 </p>
 
 <p align="center">
@@ -207,5 +207,5 @@ Personal finance and daily expense tracker that keeps everyday money management 
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:4fc3f7,55:0277bd,100:7c4dff" alt="" width="100%"/>
+  <img src="assets/footer.svg" alt="" width="100%"/>
 </p>

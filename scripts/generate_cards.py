@@ -74,12 +74,12 @@ def card(theme, w, h, title, body):
 <style>
   text{{{FONT};fill:{t['text']}}}
   .muted{{fill:{t['muted']}}} .title{{font-size:17px;font-weight:700;fill:{t['accent']}}}
-  .fade{{opacity:0;animation:fade .6s ease-out forwards}}
-  .grow{{transform-box:fill-box;transform-origin:bottom;transform:scaleY(0);animation:grow .8s cubic-bezier(.2,.8,.2,1) forwards}}
-  .growx{{transform-box:fill-box;transform-origin:left;transform:scaleX(0);animation:growx .9s cubic-bezier(.2,.8,.2,1) forwards}}
-  .draw{{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 2.2s ease-out forwards}}
-  @keyframes fade{{to{{opacity:1}}}} @keyframes grow{{to{{transform:scaleY(1)}}}}
-  @keyframes growx{{to{{transform:scaleX(1)}}}} @keyframes draw{{to{{stroke-dashoffset:0}}}}
+  .fade{{animation:fade .6s ease-out backwards}}
+  .grow{{transform-box:fill-box;transform-origin:bottom;animation:grow .8s cubic-bezier(.2,.8,.2,1) backwards}}
+  .growx{{transform-box:fill-box;transform-origin:left;animation:growx .9s cubic-bezier(.2,.8,.2,1) backwards}}
+  .draw{{stroke-dasharray:1;animation:draw 2.2s ease-out backwards}}
+  @keyframes fade{{from{{opacity:0}}}} @keyframes grow{{from{{transform:scaleY(0)}}}}
+  @keyframes growx{{from{{transform:scaleX(0)}}}} @keyframes draw{{from{{stroke-dashoffset:1}}}}
 </style>
 <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{t['accent']}"/><stop offset="1" stop-color="{t['accent2']}"/></linearGradient>
 <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{t['accent']}" stop-opacity=".45"/><stop offset="1" stop-color="{t['accent']}" stop-opacity="0"/></linearGradient></defs>

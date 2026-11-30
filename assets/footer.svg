@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="90" viewBox="0 0 1000 90" role="img" aria-label="">
+<style>
+  .w1{animation:sway 10s ease-in-out infinite alternate}
+  .w2{animation:sway 13s ease-in-out infinite alternate-reverse}
+  @keyframes sway{from{transform:translateX(0)}to{transform:translateX(-120px)}}
+</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="0">
+  <stop offset="0" stop-color="#4fc3f7"/><stop offset=".55" stop-color="#0277bd"/><stop offset="1" stop-color="#7c4dff"/>
+</linearGradient></defs>
+<path class="w1" fill="url(#bg)" fill-opacity=".45" d="M0 30 C150 0 300 60 450 30 S750 0 900 30 S1100 60 1200 30 V90 H0 Z"/>
+<path class="w2" fill="url(#bg)" d="M0 50 C120 25 260 75 400 50 S680 25 820 50 S1060 75 1200 50 V90 H0 Z"/>
+</svg>
